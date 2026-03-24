@@ -1,0 +1,17 @@
+---- LOGIN ----
+{ "message": "OTP sent", "loginSessionId": "r4hhdh" }
+
+---- VERIFY OTP ----
+{ "message": "OTP verified", "sessionId": "r4hhdh" }
+
+---- TOKEN ----
+{ "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3RAZXhhbXBsZS5jb20iLCJzZXNzaW9uSWQiOiJyNGhoZGgiLCJpYXQiOjE3NzQzNzYxNzQsImV4cCI6MTc3NDM3NzA3NH0.7x6iVTbvYerdIMupbusGjClVcRkHOa3VY7vKbnmHfcY" }
+
+---- PROTECTED ----
+{
+  "message": "Access granted",
+  "user": {
+    "email": "test@example.com"
+  },
+  "success_flag": "FLAG-dGVzdEBleGFtcGxlLmNvbV9DT01QTEVURURfQVNTSUdOTUVOVA=="
+}
